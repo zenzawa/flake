@@ -77,7 +77,6 @@
     deno
     rustup
     jq # json processor
-    antigravity-fhs
   ];
 
   # i3 = with pkgs; [
