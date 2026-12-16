@@ -9,6 +9,7 @@
     ./home/hyprland/hyprland.nix
     ./home/btop.nix
     ./home/cava.nix
+    ./home/codex.nix
     ./home/fzf.nix
     ./home/git.nix
     ./home/kitty.nix

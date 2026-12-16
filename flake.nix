@@ -19,6 +19,8 @@
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.home-manager.follows = "home-manager";
     };
+
+    codex-desktop-linux.url = "github:ilysenko/codex-desktop-linux";
   };
 
   outputs = inputs @ {
@@ -28,6 +30,7 @@
     home-manager,
     nixvim,
     stylix,
+    codex-desktop-linux,
     ...
   }: {
     # Please replace my-nixos with your hostname
@@ -54,7 +57,10 @@
           {
             home-manager.useGlobalPkgs = true;
             home-manager.useUserPackages = true;
-            home-manager.sharedModules = [nixvim.homeModules.nixvim];
+            home-manager.sharedModules = [
+              nixvim.homeModules.nixvim
+              codex-desktop-linux.homeManagerModules.default
+            ];
             home-manager.users.zenzawa = import ./home.nix;
             home-manager.extraSpecialArgs = {
               pkgs-unstable = import nixpkgs-unstable {

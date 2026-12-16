@@ -24,6 +24,7 @@ for _, cls in ipairs({
   "org.kde.easyeffects",
   "net.lutris.Lutris",
   "steam",
+  "codex-desktop",
 }) do
   hl.window_rule({
     match = { class = cls },
