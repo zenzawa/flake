@@ -74,11 +74,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1797384520,
-        "narHash": "sha256-xxkHL2vqLSBQdLWOcmTj7nMwz3RHbDJcy5nHUDz6eGw=",
+        "lastModified": 1797394550,
+        "narHash": "sha256-bIi0HH0W86CrJ56UxiOTm8SUmcPhoOUKP/cZQFU5Mnw=",
         "owner": "ilysenko",
         "repo": "codex-desktop-linux",
-        "rev": "2d4c667936513cfd9a26fc305fb022d9729cb293",
+        "rev": "9c7bb8243d357babef16f6a2e99ee2c0dd0bcafc",
         "type": "github"
       },
       "original": {
@@ -540,11 +540,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797297913,
-        "narHash": "sha256-ZGPSamuinjc4Yjn+0Ai1LQ4h8jsZdImJJ9UvVilYiLo=",
+        "lastModified": 1797369373,
+        "narHash": "sha256-jLONJM47QgKXDOUU8MfTeBO0j4ilMSEM7tOV0RRseTc=",
         "owner": "0xc000022070",
         "repo": "zen-browser-flake",
-        "rev": "e249e8772f90aaa8b0d7ee44e34ac06ff7c16c95",
+        "rev": "bfaa6483e0a88b3f71ad888bb90301eb44a83e4e",
         "type": "github"
       },
       "original": {
