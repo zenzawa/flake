@@ -71,6 +71,18 @@ fnm use 26 >/dev/null
 
 Finally, you can `.git/info/excludeAdd` the `untrack` option to your `.envrc` file to prevent accidental commits. This cleanly resolves the node binary issue.
 
+### Plugins
+
+- dshmarket https://github.com/dsh-market/dsh-market
+- Better sidebar https://github.com/omdsh-dev/DSH-better-sidebar
+- Claude code style https://github.com/Nwflower/dsh-claude-style
+- dafy-whale-theme https://github.com/yryd/dafy-whale-theme https://github.com/zenzawa/dafy-whale-theme
+- dsh-free-search https://github.com/DDDMUC/dsh-free-search
+- dsh-mobile https://github.com/saya-ch/dsh-mobile
+- sameko https://github.com/zenzawa/sameko
+
+
+
 
 # Distrobox
 
