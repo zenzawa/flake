@@ -189,6 +189,7 @@
       warper = "sudo true && sudo warp-svc & (sleep 3 && warp-cli connect) & wait";
       ama = "adb start-server &&";
       vim = "nvim";
+      y = "yazi";
       replaymusic = "rsgain easy -m MAX -p replay_music -S";
       replaymusicnoskip= "rsgain easy -m MAX -p replay_music";
       timer = "sudo -E timeshift-gtk";
