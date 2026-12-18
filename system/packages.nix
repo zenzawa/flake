@@ -48,6 +48,7 @@
     nautilus
     xclip
     wl-clipboard
+    ungoogled-chromium
   ];
 
   virt = with pkgs; [
