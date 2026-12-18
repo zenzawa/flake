@@ -48,6 +48,7 @@
     nautilus
     xclip
     wl-clipboard
+    cliphist
     ungoogled-chromium
   ];
 
