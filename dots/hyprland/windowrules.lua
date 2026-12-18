@@ -25,6 +25,8 @@ for _, cls in ipairs({
   "net.lutris.Lutris",
   "steam",
   "codex-desktop",
+  "chromium-browser",
+  "chromium",
 }) do
   hl.window_rule({
     match = { class = cls },
