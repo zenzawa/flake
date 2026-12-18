@@ -13,6 +13,10 @@
     ./system/config.nix
   ];
 
+  nixpkgs.config.permittedInsecurePackages = [
+    "cloud-hypervisor-53.1"
+  ];
+
   services.xserver.enable = true;
 
   # Copy the NixOS configuration file and link it from the resulting system
