@@ -16,7 +16,7 @@
     ./programs.nix
     # ./searx.nix
     ./ssh.nix
-    ./steam.nix
+    # ./steam.nix
     ./stylix.nix
     ./user.nix
     ./virtualisation.nix

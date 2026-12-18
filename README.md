@@ -38,6 +38,12 @@ about:preferences
 
 # Steam
 
+## to install
+
+check `system/steam.nix` and `system/config.nix`
+
+## other stuff
+
 In Steam, open a game’s Properties → Launch Options and set:
 `nvidia-offload %command%`
 
@@ -45,11 +51,11 @@ with mangohud:
 
 `MANGOHUD_CONFIG=fps,gpu_name,gpu_stats mangohud nvidia-offload %command%`
 
-## toggle mangohud
+### toggle mangohud
 
 `Right Shift + F12`
 
-## remote play
+### remote play
 
 Steam → Settings → Remote Play → turn on Enable Remote Play.
 Under Advanced Host Options, you can turn on hardware encoding and pick network settings.
