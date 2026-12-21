@@ -10,9 +10,15 @@
     ntfs3g
     libnotify
     go-mtpfs
+    quickshell
     qt5.qtquickcontrols2
     qt5.qtgraphicaleffects
     qt5.qtsvg
+    qt5.qtimageformats
+    qt5.qtmultimedia
+    qt6.qtsvg
+    qt6.qtimageformats
+    qt6.qtmultimedia
     kdePackages.qt5compat
     kdePackages.baloo
     cpuid
