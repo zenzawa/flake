@@ -6,6 +6,6 @@
     NIXOS_OZONE_WL = "1";
     # fcitx5
     XMODIFIERS = "@im=fcitx";
-    OLLAMA_HOST= "0.0.0.0:11434";
+    KWIN_WAYLAND_NO_PERMISSION_CHECKS = "1";
   };
 }
