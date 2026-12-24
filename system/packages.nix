@@ -20,6 +20,7 @@
     qt6.qtimageformats
     qt6.qtmultimedia
     kdePackages.qt5compat
+    kdePackages.kpipewire
     kdePackages.baloo
     cpuid
     playerctl
