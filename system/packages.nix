@@ -27,6 +27,7 @@
     hypridle
     swayosd
     iw
+    nvme-cli
   ];
 
   vulkan = with pkgs; [

@@ -188,6 +188,7 @@
       saymyname = "echo Heisenberg";
       warper = "sudo true && sudo warp-svc & (sleep 3 && warp-cli connect) & wait";
       ama = "adb start-server &&";
+      nvmehealth = "sudo nvme smart-log /dev/nvme0";
       vim = "nvim";
       y = "yazi";
       replaymusic = "rsgain easy -m MAX -p replay_music -S";
