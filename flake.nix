@@ -21,6 +21,11 @@
     };
 
     codex-desktop-linux.url = "github:ilysenko/codex-desktop-linux";
+
+    taskbar = {
+      url = "github:zenzawa/taskbar";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs = inputs @ {
@@ -74,6 +79,7 @@
               inherit inputs;
             };
           }
+          inputs.taskbar.nixosModules.default
           inputs.minegrub-world-sel-theme.nixosModules.default
           stylix.nixosModules.stylix
         ];
