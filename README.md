@@ -74,8 +74,6 @@ eval "$(fnm env --shell bash)"
 fnm use 26 >/dev/null
 
 sudo swapoff /dev/nvme0n1p5
-sudo swapoff /dev/zram0
-
 ```
 
 Finally, you can `.git/info/excludeAdd` the `untrack` option to your `.envrc` file to prevent accidental commits. This cleanly resolves the node binary issue.

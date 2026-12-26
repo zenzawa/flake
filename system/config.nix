@@ -47,4 +47,20 @@
     algorithm = "zstd";
     priority = 5;
   };
+
+  # ------------------- MEMORY LIMIT -----------------------------------
+  security.pam.loginLimits = [
+  {
+    domain = "@wheel";   # or your username, e.g., "madhav"
+    type   = "soft";
+    item   = "memlock";
+    value  = "unlimited";
+  }
+  {
+    domain = "@wheel";
+    type   = "hard";
+    item   = "memlock";
+    value  = "unlimited";
+  }
+];
 }
