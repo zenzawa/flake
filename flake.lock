@@ -474,11 +474,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798229533,
-        "narHash": "sha256-393mC5Cq6J47IDOtWYevnVqcdwm2a/6I1lXmJYELdUw=",
+        "lastModified": 1798381196,
+        "narHash": "sha256-V8BVtOuVYqeBau4hv+SXq9SDqMnWJoBa846G2t1lMcc=",
         "owner": "zenzawa",
         "repo": "taskbar",
-        "rev": "87a56d3e794a6171d577a700deb10bcf23da9ed0",
+        "rev": "33171a404fe148610a1eac1cbe65f98d33bfdc37",
         "type": "github"
       },
       "original": {
