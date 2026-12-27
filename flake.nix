@@ -20,8 +20,6 @@
       inputs.home-manager.follows = "home-manager";
     };
 
-    codex-desktop-linux.url = "github:ilysenko/codex-desktop-linux";
-
     taskbar = {
       url = "github:zenzawa/taskbar";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -37,7 +35,6 @@
     home-manager,
     nixvim,
     stylix,
-    codex-desktop-linux,
     ...
   }: {
     # Please replace my-nixos with your hostname
@@ -66,7 +63,6 @@
             home-manager.useUserPackages = true;
             home-manager.sharedModules = [
               nixvim.homeModules.nixvim
-              codex-desktop-linux.homeManagerModules.default
             ];
             home-manager.users.zenzawa = import ./home.nix;
             home-manager.extraSpecialArgs = {
