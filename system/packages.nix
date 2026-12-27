@@ -1,4 +1,5 @@
 {
+  inputs,
   pkgs,
   ...
 }: let
@@ -58,6 +59,7 @@
     wl-clipboard
     cliphist
     ungoogled-chromium
+    inputs.taskmanager.packages.${pkgs.system}.default
   ];
 
   virt = with pkgs; [

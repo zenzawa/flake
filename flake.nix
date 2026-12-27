@@ -26,6 +26,8 @@
       url = "github:zenzawa/taskbar";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    taskmanager.url = "github:zenzawa/TaskManager";
   };
 
   outputs = inputs @ {
