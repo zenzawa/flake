@@ -10,6 +10,7 @@
       "audio"
       "docker"
       "libvirtd"
+      "input"
     ]; 
   };
 
