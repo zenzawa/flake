@@ -27,7 +27,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    taskmanager.url = "github:zenzawa/TaskManager";
+    needy-widgets.url = "github:zenzawa/needy-widgets";
   };
 
   outputs = inputs @ {

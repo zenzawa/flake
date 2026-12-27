@@ -3,11 +3,11 @@
     "ags": {
       "inputs": {
         "astal": [
-          "taskmanager",
+          "needy-widgets",
           "astal"
         ],
         "nixpkgs": [
-          "taskmanager",
+          "needy-widgets",
           "nixpkgs"
         ]
       },
@@ -28,7 +28,7 @@
     "astal": {
       "inputs": {
         "nixpkgs": [
-          "taskmanager",
+          "needy-widgets",
           "nixpkgs"
         ]
       },
@@ -281,6 +281,26 @@
         "type": "github"
       }
     },
+    "needy-widgets": {
+      "inputs": {
+        "ags": "ags",
+        "astal": "astal",
+        "nixpkgs": "nixpkgs_3"
+      },
+      "locked": {
+        "lastModified": 1798386987,
+        "narHash": "sha256-V805tXkFJdUFA87VvA0XdPRClTzwXuKya+v8icDrnrw=",
+        "owner": "zenzawa",
+        "repo": "needy-widgets",
+        "rev": "6104442611bdb1f4ad361ce7652e6ac25a684de3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "zenzawa",
+        "repo": "needy-widgets",
+        "type": "github"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1772773019,
@@ -331,6 +351,22 @@
     },
     "nixpkgs_3": {
       "locked": {
+        "lastModified": 1798271609,
+        "narHash": "sha256-RyqXT19cGiIB62mtaHsO+FqelbvC+LbF0q211xQyCxY=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "08188e72276848880a783b2a36619fe3766f3173",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_4": {
+      "locked": {
         "lastModified": 1798067562,
         "narHash": "sha256-A6OQcR0uixYqRPYj4NhukmyBaryzfQWWkq9LRHEUMyI=",
         "owner": "nixos",
@@ -345,7 +381,7 @@
         "type": "github"
       }
     },
-    "nixpkgs_4": {
+    "nixpkgs_5": {
       "locked": {
         "lastModified": 1796961681,
         "narHash": "sha256-qKfKNbrQdLlr6oLhAnLBy0DauTxLahtUDAolnDLX+2s=",
@@ -361,7 +397,7 @@
         "type": "github"
       }
     },
-    "nixpkgs_5": {
+    "nixpkgs_6": {
       "locked": {
         "lastModified": 1790750587,
         "narHash": "sha256-VfjaoJ1Uyb7JZTrBgE5Jf2nhjtQPmD9KOd19HJwmZwM=",
@@ -377,26 +413,10 @@
         "type": "github"
       }
     },
-    "nixpkgs_6": {
-      "locked": {
-        "lastModified": 1798271609,
-        "narHash": "sha256-RyqXT19cGiIB62mtaHsO+FqelbvC+LbF0q211xQyCxY=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "08188e72276848880a783b2a36619fe3766f3173",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nixos",
-        "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
     "nixvim": {
       "inputs": {
         "flake-parts": "flake-parts",
-        "nixpkgs": "nixpkgs_4",
+        "nixpkgs": "nixpkgs_5",
         "systems": "systems_2"
       },
       "locked": {
@@ -444,12 +464,12 @@
         "codex-desktop-linux": "codex-desktop-linux",
         "home-manager": "home-manager",
         "minegrub-world-sel-theme": "minegrub-world-sel-theme",
-        "nixpkgs": "nixpkgs_3",
+        "needy-widgets": "needy-widgets",
+        "nixpkgs": "nixpkgs_4",
         "nixpkgs-unstable": "nixpkgs-unstable",
         "nixvim": "nixvim",
         "stylix": "stylix",
         "taskbar": "taskbar",
-        "taskmanager": "taskmanager",
         "zen-browser": "zen-browser"
       }
     },
@@ -462,7 +482,7 @@
         "firefox-gnome-theme": "firefox-gnome-theme",
         "flake-parts": "flake-parts_2",
         "gnome-shell": "gnome-shell",
-        "nixpkgs": "nixpkgs_5",
+        "nixpkgs": "nixpkgs_6",
         "nur": "nur",
         "systems": "systems_3",
         "tinted-kitty": "tinted-kitty",
@@ -547,26 +567,6 @@
       "original": {
         "owner": "zenzawa",
         "repo": "taskbar",
-        "type": "github"
-      }
-    },
-    "taskmanager": {
-      "inputs": {
-        "ags": "ags",
-        "astal": "astal",
-        "nixpkgs": "nixpkgs_6"
-      },
-      "locked": {
-        "lastModified": 1798386061,
-        "narHash": "sha256-bSH0fStsYaaJxOhsi3H96sJV0rax/u+sUYOnEOqUYrw=",
-        "owner": "zenzawa",
-        "repo": "TaskManager",
-        "rev": "77e5b9eaf82b9ff0c4113f2f64053ab14a5997b7",
-        "type": "github"
-      },
-      "original": {
-        "owner": "zenzawa",
-        "repo": "TaskManager",
         "type": "github"
       }
     },
