@@ -251,11 +251,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1798464562,
-        "narHash": "sha256-fBdtlWe9e5Oo1mFVXy6at70ka/oqadnyerOPc1EDGsU=",
+        "lastModified": 1798467288,
+        "narHash": "sha256-qh+1YL3hssnRwQH2o8YTX6l5iqYhiz8af0f0UUiqZi0=",
         "owner": "zenzawa",
         "repo": "needy-widgets",
-        "rev": "3e0993fd327dfeea4cdd798b0ef08a08187cf92d",
+        "rev": "a035d793230e8d3204c863a6fe55034ee73d4cd2",
         "type": "github"
       },
       "original": {
