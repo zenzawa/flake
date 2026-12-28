@@ -80,12 +80,16 @@ Finally, you can `.git/info/excludeAdd` the `untrack` option to your `.envrc` fi
 
 ### Plugins
 
-- dshmarket https://github.com/dsh-market/dsh-market
-- Better sidebar https://github.com/omdsh-dev/DSH-better-sidebar
-- Claude code style https://github.com/Nwflower/dsh-claude-style
+- Archive Manager https://github.com/michengai/dsh-archive-manager
+- Better Sidebar https://github.com/omdsh-dev/DSH-better-sidebar
+- Claude Code Style https://github.com/Nwflower/dsh-claude-style
+- Codex Subscription https://github.com/wsl043/dsh-codex-subscription
 - dafy-whale-theme https://github.com/yryd/dafy-whale-theme https://github.com/zenzawa/dafy-whale-theme
+- dshmarket https://github.com/dsh-market/dsh-market
 - dsh-free-search https://github.com/DDDMUC/dsh-free-search
+- milk https://github.com/zenzawa/milk
 - dsh-mobile https://github.com/saya-ch/dsh-mobile
+- no telemetry https://github.com/scarletkc/dsh-no-telemetry
 - sameko https://github.com/zenzawa/sameko
 
 
