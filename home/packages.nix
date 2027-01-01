@@ -69,11 +69,8 @@
   dev = with pkgs; [
     podman-desktop
     nasm
-    nodejs
-    fnm # node version manager
     direnv
     (python3.withPackages (ps: [ps.evdev]))
-    pnpm
     deno
     rustup
     jq # json processor
@@ -99,6 +96,9 @@
   unstable = with pkgs-unstable; [
     yt-dlp
     proton-vpn
+    pnpm
+    nodejs
+    fnm # node version manager
   ];
 
 in {
