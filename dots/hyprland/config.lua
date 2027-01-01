@@ -25,7 +25,7 @@ hl.config({
     rounding = 10,
     blur = {
       brightness = 0.6,
-      contrast = 3,
+      contrast = 2,
       enabled = true,
       ignore_opacity = true,
       new_optimizations = true,
