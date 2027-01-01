@@ -251,11 +251,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1798470470,
-        "narHash": "sha256-oI9KiKSvg5Xd5k0f29j70cZlObBu9iMxwDd+lBOP7lc=",
+        "lastModified": 1798802282,
+        "narHash": "sha256-1ZOEvd4//ziSn6YC6Wdxeqyh+P3AjP1XPWt0tzvyGQg=",
         "owner": "zenzawa",
         "repo": "needy-widgets",
-        "rev": "426ad6148e6bb7efe92bf08bc212924a97965e9b",
+        "rev": "bc4ff1bdf89292cc2db62a6074b0f3f78decb90d",
         "type": "github"
       },
       "original": {
@@ -575,11 +575,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798616813,
-        "narHash": "sha256-XcTBkv2VI4L+qmMqvVLLXIBwFjWL0MKK7fzDYXGXEbs=",
+        "lastModified": 1798790159,
+        "narHash": "sha256-nw4cMk33SaaZe7dyF2A/kwyNP9iNGBRfdK/o9Lsjd4U=",
         "owner": "0xc000022070",
         "repo": "zen-browser-flake",
-        "rev": "0bc97d1ec31598634408af5851eb78158e146799",
+        "rev": "5010e32623de48a08797e7d3f2993af0e61970f3",
         "type": "github"
       },
       "original": {

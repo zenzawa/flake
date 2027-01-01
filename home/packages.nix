@@ -49,7 +49,6 @@
     easyeffects
     kew
     qbittorrent
-    proton-vpn
     anki-bin
     songrec
     lazygit
@@ -99,6 +98,7 @@
 
   unstable = with pkgs-unstable; [
     yt-dlp
+    proton-vpn
   ];
 
 in {
